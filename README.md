@@ -64,7 +64,7 @@ I tested retrieval on 8 hand-written questions about the loaded paper ("Attentio
    ```
    python api.py
    ```
-5. Open http://127.0.0.1:8000, then upload a PDF or use the included `document.pdf`
+5. Open 'http://127.0.0.1:8000', then upload a PDF or use the included `document.pdf`
 6. Optional: run the retrieval evaluation with `python eval.py`
 
 ## Project structure
